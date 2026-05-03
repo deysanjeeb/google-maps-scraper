@@ -1,0 +1,6 @@
+# Dependencies
+selenium>=4.0
+
+# Chrome must be running with:
+#   google-chrome --remote-debugging-port=9222
+# No API keys required
