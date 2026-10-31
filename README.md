@@ -104,6 +104,22 @@ The `reviews` column contains:
 - **Single JSON column** — cleaner CSV than 5+ separate review columns
 - **Time-marker parsing** — reviews don't have structured containers; parsed from raw text using relative dates as anchors
 
+## Sample Output
+
+Real output from production runs (business listings across 3 cities, and extracted customer reviews):
+
+**Business listings** — [`samples/sample-business-output.csv`](samples/sample-business-output.csv)
+
+| Company | Category | Rating | Reviews | Phone |
+|---|---|---|---|---|
+| M&M Roofing, Siding & Windows - Austin | Roofing contractor | 4.7 | 127 | (512) 831-4785 |
+
+**Customer reviews** — [`samples/sample-reviews-output.csv`](samples/sample-reviews-output.csv)
+
+| Reviewer | Rating | Review |
+|---|---|---|
+| Isla Penrose | 5★ | I used the air conditioning repair service, and they did a great job… |
+
 ## Performance
 
 - ~8-10 seconds per company (full pipeline)
